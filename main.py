@@ -1,0 +1,6 @@
+nombre=input("Ingrese su nombre: ")
+print("Hola, " + nombre + "! Bienvenido al programa.")
+print(f'Encantado de conocerte'+ nombre)
+estado=input(f'¿Cómo estás hoy? ' )
+print(f'Me alegro de que estás ' + estado)
+print('Qué tengas excelente día!')
